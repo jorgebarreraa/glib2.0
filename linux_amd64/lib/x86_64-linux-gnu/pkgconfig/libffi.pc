@@ -1,4 +1,4 @@
-prefix=/root/glib-2.62.0/packages
+prefix=/root/workspace/glib/out
 libdir=${prefix}/lib/x86_64-linux-gnu
 includedir=${prefix}/include
 

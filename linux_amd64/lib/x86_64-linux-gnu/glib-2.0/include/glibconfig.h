@@ -110,7 +110,7 @@ typedef unsigned long guintptr;
 
 #define GLIB_MAJOR_VERSION 2
 #define GLIB_MINOR_VERSION 62
-#define GLIB_MICRO_VERSION 0
+#define GLIB_MICRO_VERSION 4
 
 #define G_OS_UNIX
 
